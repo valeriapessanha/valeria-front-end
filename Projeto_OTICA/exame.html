@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.min.css">
+    <link rel = "stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTICA MAIS</title>
+</head>
+<body>
+
+  <div class="container">
+   
+     <div class="mainav"> <!--menu de navegação-->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+     <img src="IMG/logo.jpg"width="100px" height="100px"> <!--DEPOIS COLOCAR A LOGO-->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+        <li class="nav-item">
+          
+          <a class="nav-link active" aria-current="page" href="historia.html">Nossa História</a> <!--colocar a tag p-->
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="localiza.html">Localização</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="exame.html">Agendar Exame </a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="nossomodelos .html"> Nossos Modelos </a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Rede sociais link
+          </a>
+
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="https://www.instagram.com/oti_casmais?gsh=MWlubjdqMjB4NDJqZA==" target="_blank">Oti_casmais</a></li><!--colocar na pag do lado target-->
+            
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+     </div>
+
+      <div class = "content">
+            <form class="row g-3">
+
+  <div class="col-md-6">
+    <label for="inputEmail4" class="form-label">Informe seu Nome</label>
+    <input type="text" class="form-control" id="nome" required> <!--required obrigatoriedade-->
+  </div>
+  <div class="col-md-4">
+    <label for="inputEmail" class="form-label">Informe seu Email</label>
+    <input type="email" class="form-control" id="email">
+  </div>
+  <div class="col-md-2">
+    <label for="inputTelefone" class="form-label">Telefone</label>
+    <input type="text" class="form-control" id="telefone" placeholder="(00)00000-0000" maxlength="14"> <!--maxlength limita a quantidade de digitos-->
+  </div>
+  <div class="col-6">
+    <label for="inputEndereco" class="form-label">Endereço</label>
+    <input type="text" class="form-control" id="endereco" readonly> <!--readonly so para leitura -->
+  </div>
+  
+  <div class="col-md-4">
+    <label for="inputCidade" class="form-label">Cidade</label>
+    <input type="text" class="form-control" id="cidade" disabled> <!--disabled desabilita fica cinza-->
+  </div>
+  <div class="col-md-2">
+    <label for="inputEstado" class="form-label">UF</label>
+    <select id="estado" class="form-select">
+      <option selected>Choose...</option>
+      <option>...</option>
+    </select>
+  </div>
+  <div class="col-md-2">
+    <label for="inputZip" class="form-label">CEP</label>
+    <input type="text" class="form-control" id="cep">
+  </div>
+    <div class="col-md-2">
+      <label for="inputData" class="form-label">Data </label>
+        <input type="date" class="form-control" id="data">
+    </div>
+    <div class="col-md-2">
+      <label for="inputHora" class="form-label"> Horário </label>
+        <input type="time" class="form-control" id="hora">
+    </div>
+  <div class="col-12">
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" id="gridCheck">
+      <label class="form-check-label" for="gridCheck">
+        Concordo com os termos
+        <!--para limitar numero de caracteres -->
+      </label>
+    </div>
+  </div>
+  <div class="col-12">
+    
+    <br><button type="button" class="btn btn-primary">Agendar </button>
+    <a href="https://wa.me/5521965443350" target="_blank"
+            src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" > </src></button>
+    
+    
+    <button type="reset" class="btn btn-danger">Limpar</button> <!--limpa todos os campos-->
+       </div>
+</form>         
+ <br><button type="button" class="btn btn-primary">Agendar </button>
+    <a href="https://wa.me/5521965443350" target="_blank"
+            src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" > </src></button>
+    
+    <!--OBS exemplo: <label for="inputQtd" class="form-label">Informe a Quantidade de Adultos</label>
+                    <input type="number" class="form-control" id="qtd_adulto" min="1" max="5">
+                </div>-->
+
+  </div>
+</form>
+
+        </div>
+        <div class = "footer">
+            <footer id="myFooter">
+                <br>
+                <p class="footer-copyright rodape">© 2025 Copyright - getbootstrap.com</p>
+                <div class="rounded-social-buttons">
+                    <a class="social-button facebook" href="#"></a>
+                    <a class="social-button linkedin" href="#"></a>
+                    <a class="social-button youtube" href="#"></a>
+                    <a class="social-button instagram" href="#"></a>
+                </div>
+          </footer>
+        </div>
+    </div>
+</body>
+</html>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>

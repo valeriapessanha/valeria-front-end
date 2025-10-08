@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label for="nome">Informe o seu Nome: </label>
+        <input type="text" id="nome">
+        <br><br>
+         <label for="nota1">Informe Nota1: </label>
+        <input type="text" id="nota1">
+        <br><br>
+         <label for="nota2">Informe Nota2: </label>
+        <input type="tex" id="nota2">
+        <br><br>
+        <label for="media">Sua Media: </label>
+        <input type="tex" id="media" readonly> <!--readonly so para leitura -->
+        <br></br>
+        <br><br><label for="situacao">Sua situação é</label>
+        <input type="tex" id="situacao" readonly>
+        <br><br>
+        <button type="button" onclick="calcular()">OK</button>
+        <button type="reset">LIMPAR</button>
+    </form>
+</body>
+</html>
+<script type="text/javascript">
+    function calcular() {
+        nome = document.getElementById("nome").value
+        nota1 = parseFloat(document.getElementById("nota1").value)
+        nota2 = parseFloat(document.getElementById("nota2").value)
+        media = (nota1 + nota2) / 2
+
+        document.getElementById("media").value = media
+        
+        if (media >= 7) {
+           document.getElementById("situacao").value = "Aprovado"
+        }
+        else {
+            document.getElementById("situacao").value = "Reprovado"
+        }
+        
+    }
+</script>

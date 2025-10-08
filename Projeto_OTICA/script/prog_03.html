@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label>Informe o seu Nome:</label>
+        <input type="text" id="nome">
+        <br><br>
+        <label>Informe o Valor da Hora Trabalhada:</label>
+        <input type="text" id="valor">
+        <br><br>
+        <label>Informe a Quantidade de Horas Trabalhadas:</label>
+        <input type="text" id="hora">
+        <br><br>
+        <label>Informe a Quantidade de Dependentes:</label>
+        <input type="text" id="dep">
+        <br><br>
+        <label>O seu Salário será de R$</label>
+        <input type="text" id="salario" readonly> <!--readonly so para leitura -->
+        <br><br>
+        <br><br>
+        <button type="button" onclick="calcular()">CONFIRMAR</button>
+        <button type="reset">LIMPAR</button>
+        <br><br>
+    </form>
+</body>
+</html>
+<script type="text/javascript">
+    function calcular(){
+        nome = document.getElementById("nome").value
+        valor = parseFloat(document.getElementById("valor").value)
+        hora = parseFloat(document.getElementById("hora").value)
+        dep = parseFloat(document.getElementById("dep").value)
+        sal = (hora * valor) + (dep * 200)
+        if (sal <= 5000){
+            sal_bonus = sal +(sal* 0.10) //sal_bonus= sal + (sal * 0.10) apresentação melor sem parenteses
+        }
+        else{
+            sal_bonus = sal
+        }
+        document.getElementById("salario").value = (hora * valor) + (dep * 200)
+    }
+</script>
