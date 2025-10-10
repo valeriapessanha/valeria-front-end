@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label for="nome">Informe o seu Telefone: </label>
+        <input type="text" id="telefone" name="telefone" placeholder="(00)00000-0000" onkeypress="mascara(this)"maxlength="14">    <!-- poderia usar pattern="\(\d{2}\)\d{4,5}-\d{4}">-->
+        <label for="nome">Informe o seu CPF: </label>
+        <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" onkeypress="mascpf(this)"maxlength="14">
+    </form>
+    
+</body>
+</html>
+<script type="text/javascript">
+    function mascara(objeto){
+        if(objeto.value.length == 0){
+            objeto.value = objeto.value + '(';
+        }
+        if(objeto.value.length == 3){
+            objeto.value = objeto.value + ')';
+        }
+        if(objeto.value.length == 9){
+            objeto.value = objeto.value + '-';
+        }
+       
+    }
+    function mascpf(numero){
+        if(numero.value.length == 3){
+            numero.value = numero.value + '.';
+        }
+        if(numero.value.length == 7){
+            numero.value = numero.value + '.';
+        }
+        if(numero.value.length == 11){
+            numero.value = numero.value + '-';
+        }
+    }
+
+</script>

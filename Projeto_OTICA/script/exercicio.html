@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>  <!--Praticando
+1- Faça um Programa que pergunte em que turno você estuda. Peça para digitar:
+M - Matutino ou V - Vespertino ou N - Noturno.
+Imprima a mensagem "Bom Dia!", "Boa Tarde!" ou "Boa Noite!" ou "Valor Inválido!", conforme o
+caso.-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   <!--essa forma é formulario com select, uma opcao de escolha-->
+    <title>Exercicio1</title>
+</head>
+<body>
+    <form>
+        <label>Selecione o Turno:</label>
+        <select id="turno" onchange="confirmar()">
+            <option value="0">Selecione</option>
+            <option value="M">Matutino</option>
+            <option value="V">Vespertino</option>
+            <option value="N">Noturno</option>
+        </select>
+        <br><br>
+    </form>
+</body>
+</html>
+<script type="text/javascript">
+    function confirmar(){
+        turno = document.getElementById("turno").value
+        if (turno == "M"){
+            alert("Bom dia!")
+        }
+        else if (turno == "V"){
+            alert("Boa tarde!")
+        }
+        else{
+            alert("Boa noite!")
+        }
+        document.getElementById("turno").value = "0"
+    }
+</script>
